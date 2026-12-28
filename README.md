@@ -1,16 +1,16 @@
-# PER — Prácticas de Reconocimiento de Formas
+# PER — Pattern Recognition Labs
 
-Repositorio con las prácticas de clasificación, optimización de hiperparámetros e ingeniería de características usando `scikit-learn` y `scikit-optimize`.
+Repository containing lab exercises on classification, hyperparameter optimization, and feature engineering using `scikit-learn` and `scikit-optimize`.
 
-## Contenido
+## Contents
 
-* **`Practica1_S4.ipynb`** — Modelos lineales discriminativos (`LogisticRegression`, `QDA`) e ingeniería de características (`make_circles`, Iris, Digits, Olivetti Faces).
-* **`P2_S1.ipynb`** — Árboles de decisión con `GridSearchCV` y PCA (Iris, Digits, Olivetti Faces).
-* **`P2_S2.ipynb`** — K-Vecinos Más Cercanos (`KNeighborsClassifier`) con pipelines y optimización bayesiana (Spambase y Olivetti Faces).
-* **`P2_S3.ipynb`** — Ensembles de árboles: Bagging y Random Forest (Spambase).
-* **`P2_S4.ipynb`** — Boosting: AdaBoost, Gradient Boosting y HistGradientBoosting (Spambase).
+- `Practica1_S4.ipynb` — Linear discriminative models (`LogisticRegression`, `QDA`) and feature engineering (`make_circles`, Iris, Digits, Olivetti Faces).
+- `P2_S1.ipynb` — Decision trees with `GridSearchCV` and PCA (Iris, Digits, Olivetti Faces).
+- `P2_S2.ipynb` — K-Nearest Neighbors (`KNeighborsClassifier`) with pipelines and Bayesian optimization (Spambase and Olivetti Faces).
+- `P2_S3.ipynb` — Tree ensembles: Bagging and Random Forest (Spambase).
+- `P2_S4.ipynb` — Boosting: AdaBoost, Gradient Boosting, and HistGradientBoosting (Spambase).
 
-## Requisitos
+## Requirements
 
 ```bash
 pip install scikit-learn scikit-optimize numpy matplotlib
